@@ -21,7 +21,7 @@ Markitanis](mailto:nicolas.markitanis@owasp.org).
 
 ### Τι είναι το OWASP
 
-Το ΟWASP (Open Web Application Security Project –
+Το ΟWASP (Open Worldwide Application Security Project –
 <http://www.owasp.org>) αποτελεί μία πρωτοβουλία που αποσκοπεί στον
 εντοπισμό και στην καταπολέμηση των τρωτών σημείων του λογισμικού
 τέτοιων εφαρμογών. Όντας ένας μη κερδοσκοπικός οργανισμός, ακολουθεί
